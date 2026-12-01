@@ -1,6 +1,6 @@
 # 📱 Mobile Price Analytics Web App
 
-Web app phân tích và dự đoán giá điện thoại với giao diện đẹp, đầy đủ 7 trang, **gộp tất cả vào 1 file `app.py` duy nhất**.
+Web app phân tích và dự đoán giá điện thoại với giao diện đẹp, đầy đủ 9 trang, **gộp tất cả vào 1 file `app.py` duy nhất**.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.30+-ff4b4b?logo=streamlit)
@@ -160,3 +160,4 @@ python -m src.eda_analysis        # EDA trong terminal
 python -m src.visualization       # Vẽ matplotlib PNG
 python -m src.model_training      # Train 5 models
 ```
+
