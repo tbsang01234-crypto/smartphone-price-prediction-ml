@@ -1,6 +1,6 @@
 # 📱 Mobile Price Analytics Web App
 
-Web app phân tích và dự đoán giá điện thoại với giao diện đẹp, đầy đủ 9 trang, **gộp tất cả vào 1 file `app.py` duy nhất**.
+Web app phân tích và dự đoán giá điện thoại với giao diện đẹp, đầy đủ 7 trang, **gộp tất cả vào 1 file `app.py` duy nhất**.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.30+-ff4b4b?logo=streamlit)
@@ -161,3 +161,31 @@ python -m src.visualization       # Vẽ matplotlib PNG
 python -m src.model_training      # Train 5 models
 ```
 
+
+## 📸 Giao diện thực tế
+
+![Dashboard Mobile Price Analytics](docs/images/dashboard.png)
+
+Dashboard hiển thị 1.422 mẫu điện thoại, 10 thương hiệu, giá trung bình 25,7 triệu VNĐ và khoảng giá 10,3–59,7 triệu VNĐ.
+
+Giao diện hiện tại có thêm chức năng so sánh và gợi ý điện thoại; tổng cộng 9 mục điều hướng.
+
+## 📊 Kết quả đánh giá mô hình
+
+| Mô hình | MAE | RMSE | R² | CV R² (mean) | CV R² (std) |
+|---|---:|---:|---:|---:|---:|
+| Linear Regression | 2.5709 | 3.4423 | 0.8924 | 0.8687 | 0.0192 |
+| Ridge Regression | 2.5714 | 3.4470 | 0.8921 | 0.8686 | 0.0190 |
+| Gradient Boosting | 2.6927 | 3.5787 | 0.8837 | 0.8417 | 0.0101 |
+| Random Forest | 2.7857 | 3.7255 | 0.8739 | 0.8476 | 0.0129 |
+| Decision Tree | 3.3647 | 4.4971 | 0.8163 | 0.7653 | 0.0281 |
+
+Linear Regression đạt R² cao nhất (0,8924) và MAE, RMSE thấp nhất trong bảng kết quả. R² thể hiện tỷ lệ phương sai được giải thích trên tập đánh giá, không phải độ chính xác phân loại. MAE và RMSE tính theo triệu VNĐ.
+
+[Báo cáo kết quả chi tiết](outputs/reports/model_comparison.csv)
+
+## 👨‍💻 Tác giả
+
+**Bùi Tấn Sang** — Dự án cá nhân.
+
+[GitHub](https://github.com/tbsang01234-crypto)
