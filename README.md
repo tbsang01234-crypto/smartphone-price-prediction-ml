@@ -1,10 +1,16 @@
 # 📱 Mobile Price Analytics Web App
 
-Web app phân tích và dự đoán giá điện thoại với giao diện đẹp, đầy đủ 7 trang, **gộp tất cả vào 1 file `app.py` duy nhất**.
+Web app phân tích và dự đoán giá điện thoại với giao diện đẹp, đầy đủ 9 trang, **gộp tất cả vào 1 file `app.py` duy nhất**.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.30+-ff4b4b?logo=streamlit)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)
+
+## 🌐 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://smartphone-price-prediction-ml.streamlit.app/)
+
+👉 [Trải nghiệm ứng dụng trực tuyến](https://smartphone-price-prediction-ml.streamlit.app/)
 
 ## ✨ Tính năng
 
@@ -13,6 +19,8 @@ Web app phân tích và dự đoán giá điện thoại với giao diện đẹ
 - 📈 **Phân tích & Insight** – EDA 5 góc nhìn chuyên sâu
 - 🎨 **Biểu đồ Trực quan** – 9 loại chart tương tác (Bar, Scatter, Heatmap, Histogram, Box, Bubble, 3D, Radar, Sunburst)
 - 🔮 **Dự đoán Giá** – Form nhập cấu hình hoặc chọn preset, kết quả có khoảng tin cậy
+- ⚖️ **So sánh điện thoại** – So sánh cấu hình hai dòng điện thoại và biểu đồ radar
+- 🎯 **Gợi ý điện thoại** – Gợi ý theo ngân sách, RAM và nhu cầu sử dụng
 - 🤖 **Hiệu năng Mô hình** – So sánh 5 thuật toán (MAE, RMSE, R²)
 - ℹ️ **Giới thiệu** – Tài liệu & hướng dẫn sử dụng
 
@@ -21,7 +29,7 @@ Web app phân tích và dự đoán giá điện thoại với giao diện đẹ
 ```
 mobile_price_analysis/
 │
-├── app.py                          # ⭐ TOÀN BỘ UI 7 TRANG ở 1 file (chạy streamlit run app.py)
+├── app.py                          # ⭐ TOÀN BỘ UI 9 TRANG ở 1 file (chạy streamlit run app.py)
 ├── main.py                         # CLI: chạy toàn bộ pipeline
 ├── requirements.txt                # Dependencies
 ├── README.md
@@ -88,7 +96,7 @@ Web app tự động mở tại `http://localhost:8501`. Dùng **sidebar bên tr
 
 ## 🎨 Thiết kế
 
-- **Single-file architecture** – Toàn bộ 7 trang trong `app.py` duy nhất, dễ đọc, dễ sửa
+- **Single-file architecture** – Toàn bộ 9 trang trong `app.py` duy nhất, dễ đọc, dễ sửa
 - **Sidebar navigation** – Chuyển trang bằng radio button trong sidebar
 - **Backend tách biệt** – Logic xử lý data/ML ở `src/`, UI ở `app.py`
 - **Custom theme** – Gradient tím-hồng hiện đại, font Inter
