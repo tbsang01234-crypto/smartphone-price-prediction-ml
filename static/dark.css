@@ -1,0 +1,17 @@
+/* Dark mode: loaded only when the sidebar toggle is enabled. */
+:root { color-scheme: dark; --mp-card:#1e293b; --mp-text:#e2e8f0; --mp-muted:#a5b4c8; --mp-border:#334155; }
+[data-testid="stAppViewContainer"], [data-testid="stApp"], [data-testid="stSidebar"] { background:#0f172a !important; color:var(--mp-text) !important; }
+[data-testid="stSidebar"] { background:#111827 !important; }
+[data-testid="stHeader"] { background:transparent !important; }
+[data-testid="stMarkdownContainer"], [data-testid="stWidgetLabel"], [data-testid="stWidgetLabel"] p, [data-testid="stHeading"], h1,h2,h3,h4,h5,h6, .stRadio label, .stMultiSelect label, .stTextInput label { color:var(--mp-text) !important; }
+.kpi-card, [data-testid="stMetric"], [data-testid="stExpander"], [data-testid="stFileUploader"] section, .stTabs [data-baseweb="tab-list"] { background:var(--mp-card) !important; border-color:var(--mp-border) !important; }
+.kpi-value, .section-header h2, [data-testid="stMetricValue"], [data-testid="stExpander"] summary { color:var(--mp-text) !important; }
+.kpi-label, .sidebar-brand p, [data-testid="stMetricLabel"], .stCaption, [data-testid="stCaptionContainer"], .stTabs [data-baseweb="tab"] { color:var(--mp-muted) !important; }
+.stTabs [aria-selected="true"], .stTabs [data-baseweb="tab"]:hover { background:#334155 !important; color:#c7d2fe !important; }
+[data-baseweb="input"], [data-baseweb="select"] > div, [data-baseweb="textarea"], [data-baseweb="popover"], [role="listbox"], [role="option"], input, textarea, [data-testid="stNumberInput"] button, button[kind="secondary"] { background:#1e293b !important; color:#e2e8f0 !important; border-color:#475569 !important; }
+[data-baseweb="select"] span, [data-baseweb="select"] svg, [data-testid="stFileUploader"] small { color:#e2e8f0 !important; }
+.info-box { background:#172554; color:#bfdbfe; }
+.success-box { background:#064e3b; color:#a7f3d0; }
+.warning-box { background:#451a03; color:#fde68a; }
+[data-testid="stFileUploader"] button, [data-testid="stSidebar"] .stButton > button[kind="secondary"] { background:#334155 !important; color:#e2e8f0 !important; }
+::-webkit-scrollbar-track { background:#0f172a; }
