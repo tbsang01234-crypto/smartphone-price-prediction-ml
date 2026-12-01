@@ -15,7 +15,21 @@ venv/
 .DS_Store
 Thumbs.db
 .vscode/
+.idea/
 
 # Local outputs
 outputs/models/
 outputs/figures/
+
+# Log files
+*.log
+
+# Compressed files
+*.zip
+
+# Local database
+*.sqlite3
+
+# Security
+.env
+.env.*
