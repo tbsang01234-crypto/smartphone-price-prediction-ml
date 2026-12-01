@@ -81,7 +81,7 @@ Lệnh này sẽ:
 ### Bước 3: Khởi động web app
 
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 Web app tự động mở tại `http://localhost:8501`. Dùng **sidebar bên trái** để chuyển giữa các trang.
@@ -160,21 +160,3 @@ python -m src.eda_analysis        # EDA trong terminal
 python -m src.visualization       # Vẽ matplotlib PNG
 python -m src.model_training      # Train 5 models
 ```
-
-## 👨‍💻 Tác giả
-
-**Nguyễn Duy Toại** – Software Engineer, Hà Nội 🇻🇳
-
----
-
-Made with ❤️ using Streamlit & scikit-learn • 2026
-
-### Chế độ sáng/tối
-Bật hoặc tắt công tắc **🌙 Chế độ tối** ở sidebar. Lựa chọn được giữ trong phiên Streamlit khi chuyển trang.
-
-### Tính năng mở rộng
-- So sánh hai dòng điện thoại trong dataset, bảng cấu hình và radar min–max.
-- Gợi ý theo ngân sách, RAM và nhu cầu; điểm xếp hạng theo trọng số công khai.
-- Giải thích dự đoán bằng thay đổi từng đặc trưng so với tham chiếu, không phải SHAP.
-- Lịch sử 50 dự đoán gần nhất lưu SQLite tại outputs/prediction_history.sqlite3; dùng chung trên máy chạy app, có nút xóa và tải CSV.
-- Giữ chế độ sáng/tối. Chạy `pip install -r requirements.txt` rồi `streamlit run app.py`. Nếu chưa có mô hình, huấn luyện từ trang Dự đoán Giá.
