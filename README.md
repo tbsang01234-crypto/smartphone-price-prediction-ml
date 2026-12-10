@@ -192,8 +192,4 @@ Linear Regression đạt R² cao nhất (0,8924) và MAE, RMSE thấp nhất tro
 
 [Báo cáo kết quả chi tiết](outputs/reports/model_comparison.csv)
 
-## 👨‍💻 Tác giả
-
-**Bùi Tấn Sang** — Dự án cá nhân.
-
 [GitHub](https://github.com/tbsang01234-crypto)
